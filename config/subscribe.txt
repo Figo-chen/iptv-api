@@ -9,6 +9,8 @@ https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/refs/heads/main/tvbox/li
 https://raw.githubusercontent.com/bang359/dsj/refs/heads/main/dsjcs1.txt
 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/work/港澳台.txt
 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx365.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/jishitang/Tool/refs/heads/main/ok
+https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
