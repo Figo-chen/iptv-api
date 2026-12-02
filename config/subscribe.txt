@@ -3,9 +3,12 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-
-
-
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/cat
+https://raw.githubusercontent.com/alantang1977/cluntop/refs/heads/main/lib/iptv.txt
+https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/refs/heads/main/tvbox/lib/iptv.txt
+https://raw.githubusercontent.com/bang359/dsj/refs/heads/main/dsjcs1.txt
+https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/work/港澳台.txt
+https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx365.txt
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
