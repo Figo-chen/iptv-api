@@ -46,7 +46,7 @@ jobs:
       - name: Install pipenv
         run: pip3 install --user pipenv
       - name: Install dependecies
-        run: pipenv --python 3.13 && pipenv install --deploy
+        run: pipenv --python $(which python) && pipenv install --deploy
       - name: Update
         run: pipenv run dev
       - name: Commit and push if changed
