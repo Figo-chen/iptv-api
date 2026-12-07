@@ -32,16 +32,15 @@ jobs:
       - name: Set branch name
         id: vars
         run: echo "BRANCH_NAME=${{ github.repository_owner == 'Guovin' && 'gd' || 'master' }}" >> $GITHUB_ENV
-      - name: Checkout
-        uses: actions/checkout@v5
+      - uses: actions/checkout@v3
         with:
           ref: ${{ env.BRANCH_NAME }}
-      - name: Run with setup-python $(which python)
+      - name: Checkout
         uses: actions/checkout@v5
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: python $(which python)
+          python-version: '3.13'
           update-environment: true
           cache: 'pipenv'
       - name: Install FFmpeg
@@ -49,7 +48,7 @@ jobs:
       - name: Install pipenv
         run: pip3 install --user pipenv
       - name: Install dependecies
-        run: pipenv --python $(which python) && pipenv install --deploy
+        run: pipenv --python 3.13 && pipenv install --deploy
       - name: Update
         run: pipenv run dev
       - name: Commit and push if changed
