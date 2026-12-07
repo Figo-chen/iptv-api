@@ -19,7 +19,6 @@
 # https://gh-proxy.com/https://raw.githubusercontent.com/jishitang/Tool/refs/heads/main/ok
 # http://rihou.cc:567/gggg.nzk
 # https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/iptv_api/refs/heads/main/output/live_ipv4.txt
-
 # https://live.zbds.top/tv/iptv6.txt
  # https://live.zbds.top/tv/iptv6.m3u
  # https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
@@ -107,6 +106,8 @@
 # https://raw.githubusercontent.com/zuomy2021/tv/main/rihou.cc2.htm
 # https://raw.githubusercontent.com/zuomy2021/tv/main/test1.txt
 # https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/output/user_result.txt
+ # https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+# https://raw.githubusercontent.com/kimwang1978/collect-txt/main/others_output.txt
  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
  https://raw.githubusercontent.com/vamoschuck/TV/main/M3U
@@ -125,7 +126,6 @@ https://raw.githubusercontent.com/qy1987/TV1999/main/outputs/ipv4.txt
 https://raw.githubusercontent.com/fuyu33788/FZYI/main/qt2
 https://raw.githubusercontent.com/fuyu33788/FZYI/main/lt
 https://raw.githubusercontent.com/fuyu33788/FZYI/main/yd
-https://raw.githubusercontent.com/zuomy2021/tv/main/iptv.m3u
 https://raw.githubusercontent.com/zuomy2021/tv/main/iptv.txt
 https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.txt
 https://raw.githubusercontent.com/hll2022-tea/tv_yuan/main/tvbox_live_release
@@ -133,5 +133,4 @@ https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.tx
 https://raw.githubusercontent.com/q1017673817/iptvz/62feb02f32ea7a3eb2939a24bb01cd4eebbe4ee3/txt/%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1.txt
 https://raw.githubusercontent.com/yewengood/yahu/main/speedtest/gddx_fofa.txt
 
- # https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
-# https://raw.githubusercontent.com/kimwang1978/collect-txt/main/others_output.txt
+# https://raw.githubusercontent.com/zuomy2021/tv/main/iptv.m3u
