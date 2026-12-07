@@ -1,3 +1,5 @@
+permissions:
+  contents: write
 name: 'Update schedule'
 
 # ⚠️注意：请不要在 fork 的仓库中添加 `on: schedule` 定时任务（cron）。
