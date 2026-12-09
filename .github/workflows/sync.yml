@@ -18,7 +18,7 @@ jobs:
       - name: 合并
         run: |
           # 添加上游仓库（允许已存在）
-          git remote add upstream https://github.com/Guovin/iptv-api.git || true
+          git remote add upstream https://github.com/yyyr-otz/iptv-api.git || true
 
           # 设置提交者信息
           git config --global user.name "GitHub Actions"
