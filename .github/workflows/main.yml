@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   
-   deploy:
+  deploy:
     runs-on: ubuntu-latest
   generate:
     runs-on: ubuntu-latest
