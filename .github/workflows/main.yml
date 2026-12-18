@@ -21,9 +21,6 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  
-  deploy:
-    runs-on: ubuntu-latest
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 300
